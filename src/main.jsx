@@ -39,7 +39,7 @@ function App() {
         <div className="hero-copy">
           <div className="eyebrow"><span className="status-dot"/> SOFTWARE ENGINEER <span className="eyebrow-line"/> ATLANTA, GA</div>
           <h1>Building systems<br/>that <em>move things</em><span className="period">.</span></h1>
-          <p className="hero-intro">I’m Anisha — a software engineer working at the intersection of backend systems, payments, and data. I like turning complex problems into dependable, thoughtfully designed software.</p>
+          <p className="hero-intro">I’m Anisha — a software engineer building distributed backend systems for high-volume payment and financial transaction workflows. I’m drawn to complex systems problems, thoughtful API design, and the engineering practices that make critical software dependable.</p>
           <div className="hero-actions">
             <a className="button-primary" href="#experience">Explore my work <ArrowDownRight size={16}/></a>
             <a className="text-link" href="mailto:anishapr@gmail.com">Say hello <ArrowUpRight size={15}/></a>
@@ -62,8 +62,8 @@ function App() {
           <div className="intro-main">
             <h2>Curious by nature.<br/><span>Systems-minded by design.</span></h2>
             <div className="intro-bottom">
-              <p>My work is grounded in a simple idea: the best engineering makes difficult things feel effortless. I’m especially drawn to distributed systems, financial technology, and the details that make software reliable at scale.</p>
-              <div className="education-note"><span className="note-icon"><Sparkles size={17}/></span><div><strong>Georgia Institute of Technology</strong><small>B.S. Industrial Engineering · Data Science<br/>Minor in Computer Science · Dec 2024</small></div></div>
+              <p>I build backend systems for financial products, from real-time payment integrations to event-driven workflows and reconciliation pipelines. I enjoy taking ambiguous requirements, shaping the technical approach, and carrying systems through implementation, rollout, and observability.</p>
+              <div className="education-note"><span className="note-icon"><Sparkles size={17}/></span><div><strong>Georgia Institute of Technology</strong><small>B.S. Industrial Engineering · GPA 3.96<br/>Data Science concentration · CS (Machine Learning) minor · Dec 2024</small></div></div>
             </div>
           </div>
         </div>
@@ -75,26 +75,61 @@ function App() {
           <article className="timeline-item current">
             <div className="timeline-date">JAN 2026 — PRESENT</div>
             <div className="timeline-content">
-              <div className="role-head"><div><h3>Senior Associate Software Engineer</h3><div className="company">Capital One <span>·</span> Payments</div></div><span className="current-tag">CURRENT</span></div>
-              <p>Designing and building backend services across payment processing and reconciliation workflows, with a focus on scale, resilience, and operational clarity.</p>
-              <ul><li>Build distributed backend systems supporting high-volume payment reconciliation and processing.</li><li>Own GraphQL integrations across Java/Spring services, supporting production traffic and cross-service workflows.</li><li>Drive technical design, rollout planning, and observability practices with a focus on service reliability.</li><li>Developed an LLM-assisted anomaly detection workflow to improve pre-production issue discovery.</li></ul>
-              <div className="skill-row"><span>Java</span><span>Spring</span><span>GraphQL</span><span>AWS</span><span>Distributed systems</span><span>Observability</span></div>
+              <div className="role-head"><div><h3>Software Engineer II</h3><div className="company">Capital One <span>·</span> Payments <span>·</span> Atlanta, GA</div></div><span className="current-tag">CURRENT</span></div>
+              <p>Building distributed backend systems for high-volume payment and financial transaction workflows.</p>
+              <ul>
+                <li>Architected extensions to a financial reconciliation system processing 3M+ transactions/day, resolving ambiguous ledger data requirements and defining extensible workflows and downstream integration contracts.</li>
+                <li>Owned GraphQL integrations across 4 Java real-time payment services (100–500 TPS), evaluating latency against customer experience SLAs; authored architecture docs and designed rollout and observability strategies maintaining 99.99% uptime.</li>
+                <li>Introduced an SQS/S3 event-driven processing pattern with dead-letter queues for credit balance refund events, automating ~10K manual cases/month and defining failure-handling and recovery paths.</li>
+                <li>Built an LLM-assisted anomaly detection workflow for payment data pipelines, collaborating with product to define detection requirements and diagnostic outputs; increased pre-production issue detection by 35%.</li>
+              </ul>
+              <div className="skill-row"><span>Java</span><span>GraphQL</span><span>AWS SQS/S3</span><span>Distributed systems</span><span>Observability</span><span>LLM workflows</span></div>
             </div>
           </article>
           <article className="timeline-item">
             <div className="timeline-date">FEB 2025 — JAN 2026</div>
             <div className="timeline-content">
-              <h3>Associate Software Engineer</h3><div className="company">Capital One <span>·</span> Payments</div>
-              <p>Helped modernize debit payment infrastructure by leading a migration to Go-based services running on AWS Fargate.</p>
-              <ul><li>Led migration work for a high-throughput debit payment workflow to containerized Go services.</li><li>Worked across AWS infrastructure and production tooling to support reliable service delivery.</li></ul>
-              <div className="skill-row"><span>Go</span><span>AWS Fargate</span><span>DynamoDB</span><span>CloudWatch</span><span>Step Functions</span></div>
+              <h3>Software Engineer I</h3><div className="company">Capital One <span>·</span> Payments <span>·</span> Atlanta, GA</div>
+              <ul>
+                <li>Led error handling standardization for 120K+ daily debit payments migrating from legacy infrastructure to Go-based AWS Fargate services, coordinating across 5 teams and 3 distributed systems to improve fault isolation, resiliency, and observability.</li>
+                <li>Engineered an end-to-end integration testing framework using AWS Lambda, Step Functions, and Python, achieving 70% coverage of distributed payment flows and improving release confidence.</li>
+              </ul>
+              <div className="skill-row"><span>Go</span><span>AWS Fargate</span><span>Lambda</span><span>Step Functions</span><span>Python</span></div>
             </div>
           </article>
           <article className="timeline-item">
-            <div className="timeline-date">PREVIOUS EXPERIENCE</div>
+            <div className="timeline-date">JUN 2024 — AUG 2024</div>
             <div className="timeline-content">
-              <h3>R&D Intern</h3><div className="company">Siemens</div>
-              <p>Contributed to research and development work, building on an analytical foundation in industrial engineering and data science.</p>
+              <h3>Software Engineering Intern</h3><div className="company">Capital One <span>·</span> Atlanta, GA</div>
+              <ul>
+                <li>Developed a local black-box testing UI using Angular and Electron, reducing CI/CD pipeline load by 50% for multiple engineering teams and accelerating developer iteration cycles.</li>
+                <li>Reduced validation latency by 30% by building frontend performance dashboards to identify regressions pre-deployment.</li>
+              </ul>
+              <div className="skill-row"><span>Angular</span><span>Electron</span><span>CI/CD</span><span>Performance dashboards</span></div>
+            </div>
+          </article>
+          <article className="timeline-item">
+            <div className="timeline-date">MAY 2023 — FEB 2024</div>
+            <div className="timeline-content">
+              <h3>Software Engineering Intern</h3><div className="company">Siemens <span>·</span> Atlanta, GA</div>
+              <ul>
+                <li>Developed a Python cloud solution to streamline Snowflake table editing, reducing manual data entry effort by 80%.</li>
+                <li>Spearheaded Streamlit adoption for data visualization, leveraging Snowpark for efficient ETL to reduce run time by 30%.</li>
+                <li>Built a chatbot using Azure and OpenAI tools in Python, projected to save $1 million by addressing SAP tickets.</li>
+                <li>Designed and tested a data model for a Sales Target app, incorporating data validations aligned with business guidelines.</li>
+              </ul>
+              <div className="skill-row"><span>Python</span><span>Snowflake</span><span>Snowpark</span><span>Streamlit</span><span>Azure</span></div>
+            </div>
+          </article>
+          <article className="timeline-item">
+            <div className="timeline-date">JAN 2023 — AUG 2023</div>
+            <div className="timeline-content">
+              <h3>Data Science Intern</h3><div className="company">Greptile (YC) <span>·</span> Atlanta, GA</div>
+              <ul>
+                <li>Built a Reddit feedback extraction pipeline using NLP and REST APIs, filtering ~15% of low-signal content.</li>
+                <li>Implemented similarity search and clustering techniques on text embeddings to identify patterns in user feedback.</li>
+              </ul>
+              <div className="skill-row"><span>Python</span><span>NLP</span><span>REST APIs</span><span>Embeddings</span><span>Clustering</span></div>
             </div>
           </article>
         </div>
@@ -113,7 +148,12 @@ function App() {
 
       <section className="section wrap toolkit">
         <div className="section-kicker">04 — THE TOOLKIT</div><div className="toolkit-content"><h2>Tools I work with<span className="period">.</span></h2><div className="toolkit-list">
-          <div><small>LANGUAGES</small><p>Java · Go · Python · SQL</p></div><div><small>BACKEND & APIS</small><p>Spring · REST · GraphQL</p></div><div><small>CLOUD & INFRASTRUCTURE</small><p>AWS · Fargate · DynamoDB · Lambda · Step Functions</p></div><div><small>ENGINEERING</small><p>Distributed systems · Observability · CI/CD · Data analysis</p></div>
+          <div><small>LANGUAGES</small><p>Java · Go · Python · SQL · TypeScript</p></div>
+          <div><small>BACKEND & APIS</small><p>Distributed systems · API design · REST APIs · GraphQL · Event-driven architecture · Spring Boot</p></div>
+          <div><small>CLOUD & INFRASTRUCTURE</small><p>AWS · Fargate · DynamoDB · Docker · Lambda · Step Functions · CI/CD · Data processing pipelines</p></div>
+          <div><small>TOOLS & FRAMEWORKS</small><p>Git · Snowflake · Angular · Snowpark</p></div>
+          <div><small>OBSERVABILITY</small><p>Splunk · New Relic · Observe · OpenTelemetry</p></div>
+          <div><small>CERTIFICATION</small><p>AWS Certified Solutions Architect – Associate (SAA-C03)</p></div>
         </div></div>
       </section>
 
