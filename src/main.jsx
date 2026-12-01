@@ -1,6 +1,6 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import { ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail, MoveUpRight, Terminal, Network, Workflow, Layers3, MapPin, Sparkles } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, Github, Linkedin, MoveUpRight, Network, Workflow, Layers3, Sparkles } from 'lucide-react';
 import './styles.css';
 
 const projects = [
@@ -31,7 +31,7 @@ function App() {
       <nav aria-label="Main navigation">
         <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected work</a>
       </nav>
-      <a className="nav-contact" href="mailto:anishaprash@gmail.com">Get in touch <ArrowUpRight size={14}/></a>
+      <a className="nav-contact" href="https://www.linkedin.com/in/anisha-prashanth/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={14}/></a>
     </header>
 
     <main id="top">
@@ -42,16 +42,15 @@ function App() {
           <p className="hero-intro">I’m Anisha — a software engineer building distributed backend systems for high-volume payment and financial transaction workflows. I’m drawn to complex systems problems, thoughtful API design, and the engineering practices that make critical software dependable.</p>
           <div className="hero-actions">
             <a className="button-primary" href="#experience">Explore my work <ArrowDownRight size={16}/></a>
-            <a className="text-link" href="mailto:anishapr@gmail.com">Say hello <ArrowUpRight size={15}/></a>
           </div>
         </div>
-        <div className="hero-art" aria-label="Abstract technical illustration">
-          <div className="art-label label-top">SYSTEMS / 001</div>
-          <div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="orbit orbit-three"/>
-          <div className="core"><span>AP</span><i/></div>
-          <div className="node node-a"/><div className="node node-b"/><div className="node node-c"/>
-          <div className="art-cross cross-a">+</div><div className="art-cross cross-b">+</div>
-          <div className="art-label label-bottom">ENGINEERING WITH INTENT · EST. 2025</div>
+        <div className="hero-portrait">
+          <div className="portrait-accent"/>
+          <div className="portrait-frame">
+            <img src="/anisha-prashanth.webp" alt="Anisha Prashanth outdoors in front of a mountain lake" />
+            <div className="portrait-fallback">AP</div>
+          </div>
+          <div className="portrait-caption"><span className="status-dot"/> BASED IN ATLANTA, GA</div>
         </div>
         <div className="hero-foot"><span>01 / INTRODUCTION</span><span>SCROLL TO EXPLORE <ArrowDownRight size={13}/></span></div>
       </section>
@@ -60,9 +59,9 @@ function App() {
         <div className="wrap intro-grid">
           <div className="section-kicker">01 — A LITTLE ABOUT ME</div>
           <div className="intro-main">
-            <h2>Curious by nature.<br/><span>Systems-minded by design.</span></h2>
+            <h2>Curious by nature.<br/><span>Always learning by doing.</span></h2>
             <div className="intro-bottom">
-              <p>I build backend systems for financial products, from real-time payment integrations to event-driven workflows and reconciliation pipelines. I enjoy taking ambiguous requirements, shaping the technical approach, and carrying systems through implementation, rollout, and observability.</p>
+              <p>I studied Industrial Engineering at Georgia Tech, with a focus in Data Science and a minor in Computer Science. These days, I’m a software engineer at Capital One, where I work on the backend systems behind payments and other financial products. I like untangling tricky problems, learning new technologies, and seeing an idea make its way into the real world.</p>
               <div className="education-note"><span className="note-icon"><Sparkles size={17}/></span><div><strong>Georgia Institute of Technology</strong><small>B.S. Industrial Engineering · GPA 3.96<br/>Data Science concentration · CS (Machine Learning) minor · Dec 2024</small></div></div>
             </div>
           </div>
@@ -157,10 +156,9 @@ function App() {
         </div></div>
       </section>
 
-      <section className="contact-section"><div className="wrap contact-inner"><div className="section-kicker">05 — WHAT’S NEXT</div><h2>Have a good problem<br/>to <em>solve?</em></h2><p>I’m always happy to connect with thoughtful people building useful things.</p><a className="button-light" href="mailto:anishapr@gmail.com">Let’s talk <ArrowUpRight size={16}/></a><div className="contact-orbit"/></div></section>
     </main>
 
-    <footer className="footer wrap"><a className="wordmark" href="#top">AP<span>.</span></a><span>© {new Date().getFullYear()} Anisha Prashanth</span><div className="socials"><a href="https://github.com/anishaprashanth" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={17}/></a><a href="https://www.linkedin.com/in/anisha-prashanth/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17}/></a><a href="mailto:anishapr@gmail.com" aria-label="Email"><Mail size={17}/></a></div></footer>
+    <footer className="footer wrap"><a className="wordmark" href="#top">AP<span>.</span></a><span>© {new Date().getFullYear()} Anisha Prashanth</span><div className="socials"><a href="https://github.com/anishaprashanth" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={17}/></a><a href="https://www.linkedin.com/in/anisha-prashanth/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17}/></a></div></footer>
   </>;
 }
 
