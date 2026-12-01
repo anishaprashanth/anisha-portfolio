@@ -104,7 +104,7 @@ function App() {
             <div className="portrait-accent" />
             <div className="portrait-frame">
               <img
-                src="/anisha-prashanth.webp"
+                src="/anisha-prashanth.jpeg"
                 alt="Anisha Prashanth outdoors in front of a mountain lake"
               />
               <div className="portrait-fallback">AP</div>
